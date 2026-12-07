@@ -1,0 +1,10 @@
+# Training outputs (adapters, checkpoints): large, and readers make their own
+**/outputs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# marimo session files at the top level belong to local notebooks, not tutorials
+/__marimo__/
