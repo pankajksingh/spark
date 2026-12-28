@@ -1,0 +1,1602 @@
+[
+ {
+  "step": 0,
+  "reward": 0.5096,
+  "loss": 0.5524,
+  "grad_norm": 41.25,
+  "skipped": 6.0,
+  "hours": 0.0847
+ },
+ {
+  "step": 1,
+  "reward": 0.5323,
+  "loss": 0.5386,
+  "grad_norm": 43.25,
+  "skipped": 7.0,
+  "hours": 0.1701
+ },
+ {
+  "step": 2,
+  "reward": 0.5949,
+  "loss": 0.5052,
+  "grad_norm": 42.5,
+  "skipped": 9.0,
+  "hours": 0.2667
+ },
+ {
+  "step": 3,
+  "reward": 0.4905,
+  "loss": 0.5153,
+  "grad_norm": 40.5,
+  "skipped": 14.0,
+  "hours": 0.3849
+ },
+ {
+  "step": 4,
+  "reward": 0.6582,
+  "loss": 0.5613,
+  "grad_norm": 47.0,
+  "skipped": 8.0,
+  "hours": 0.4743
+ },
+ {
+  "step": 5,
+  "reward": 0.7193,
+  "loss": 0.4967,
+  "grad_norm": 43.25,
+  "skipped": 7.0,
+  "hours": 0.5617
+ },
+ {
+  "step": 6,
+  "reward": 0.6752,
+  "loss": 0.4894,
+  "grad_norm": 39.25,
+  "skipped": 7.0,
+  "hours": 0.6475
+ },
+ {
+  "step": 7,
+  "reward": 0.6385,
+  "loss": 0.5035,
+  "grad_norm": 47.5,
+  "skipped": 11.0,
+  "hours": 0.748
+ },
+ {
+  "step": 8,
+  "reward": 0.6694,
+  "loss": 0.4839,
+  "grad_norm": 43.75,
+  "skipped": 1.0,
+  "hours": 0.8159
+ },
+ {
+  "step": 9,
+  "reward": 0.6598,
+  "loss": 0.527,
+  "grad_norm": 43.75,
+  "skipped": 2.0,
+  "hours": 0.8838
+ },
+ {
+  "step": 10,
+  "reward": 0.5842,
+  "loss": 0.517,
+  "grad_norm": 43.25,
+  "skipped": 8.0,
+  "hours": 0.9747
+ },
+ {
+  "step": 11,
+  "reward": 0.7697,
+  "loss": 0.5136,
+  "grad_norm": 37.0,
+  "skipped": 2.0,
+  "hours": 1.0377
+ },
+ {
+  "step": 12,
+  "reward": 0.7397,
+  "loss": 0.5102,
+  "grad_norm": 41.75,
+  "skipped": 5.0,
+  "hours": 1.1121
+ },
+ {
+  "step": 13,
+  "reward": 0.7416,
+  "loss": 0.4875,
+  "grad_norm": 38.25,
+  "skipped": 5.0,
+  "hours": 1.1886
+ },
+ {
+  "step": 14,
+  "reward": 0.7358,
+  "loss": 0.5402,
+  "grad_norm": 40.0,
+  "skipped": 6.0,
+  "hours": 1.2642
+ },
+ {
+  "step": 15,
+  "reward": 0.8039,
+  "loss": 0.533,
+  "grad_norm": 41.5,
+  "skipped": 8.0,
+  "hours": 1.3535
+ },
+ {
+  "step": 16,
+  "reward": 0.6551,
+  "loss": 0.482,
+  "grad_norm": 38.75,
+  "skipped": 13.0,
+  "hours": 1.4628
+ },
+ {
+  "step": 17,
+  "reward": 0.7038,
+  "loss": 0.4997,
+  "grad_norm": 34.5,
+  "skipped": 7.0,
+  "hours": 1.5497
+ },
+ {
+  "step": 18,
+  "reward": 0.6876,
+  "loss": 0.5209,
+  "grad_norm": 38.25,
+  "skipped": 3.0,
+  "hours": 1.6228
+ },
+ {
+  "step": 19,
+  "reward": 0.6883,
+  "loss": 0.5068,
+  "grad_norm": 36.75,
+  "skipped": 10.0,
+  "hours": 1.7223
+ },
+ {
+  "step": 20,
+  "reward": 0.7743,
+  "loss": 0.477,
+  "grad_norm": 40.0,
+  "skipped": 8.0,
+  "hours": 1.8102
+ },
+ {
+  "step": 21,
+  "reward": 0.8166,
+  "loss": 0.5088,
+  "grad_norm": 41.0,
+  "skipped": 7.0,
+  "hours": 1.8895
+ },
+ {
+  "step": 22,
+  "reward": 0.7244,
+  "loss": 0.5084,
+  "grad_norm": 36.0,
+  "skipped": 3.0,
+  "hours": 1.9586
+ },
+ {
+  "step": 23,
+  "reward": 0.712,
+  "loss": 0.4959,
+  "grad_norm": 36.5,
+  "skipped": 5.0,
+  "hours": 2.0347
+ },
+ {
+  "step": 24,
+  "reward": 0.6695,
+  "loss": 0.499,
+  "grad_norm": 35.25,
+  "skipped": 11.0,
+  "hours": 2.1327
+ },
+ {
+  "step": 25,
+  "reward": 0.7534,
+  "loss": 0.5424,
+  "grad_norm": 38.25,
+  "skipped": 7.0,
+  "hours": 2.2226
+ },
+ {
+  "step": 26,
+  "reward": 0.7238,
+  "loss": 0.4791,
+  "grad_norm": 40.75,
+  "skipped": 2.0,
+  "hours": 2.2946
+ },
+ {
+  "step": 27,
+  "reward": 0.7665,
+  "loss": 0.4967,
+  "grad_norm": 38.0,
+  "skipped": 4.0,
+  "hours": 2.368
+ },
+ {
+  "step": 28,
+  "reward": 0.7938,
+  "loss": 0.5383,
+  "grad_norm": 39.5,
+  "skipped": 4.0,
+  "hours": 2.4371
+ },
+ {
+  "step": 29,
+  "reward": 0.6638,
+  "loss": 0.5055,
+  "grad_norm": 35.75,
+  "skipped": 5.0,
+  "hours": 2.5215
+ },
+ {
+  "step": 30,
+  "reward": 0.8304,
+  "loss": 0.4942,
+  "grad_norm": 36.0,
+  "skipped": 6.0,
+  "hours": 2.5984
+ },
+ {
+  "step": 31,
+  "reward": 0.8229,
+  "loss": 0.5528,
+  "grad_norm": 41.25,
+  "skipped": 6.0,
+  "hours": 2.6758
+ },
+ {
+  "step": 32,
+  "reward": 0.6245,
+  "loss": 0.5259,
+  "grad_norm": 37.0,
+  "skipped": 3.0,
+  "hours": 2.7521
+ },
+ {
+  "step": 33,
+  "reward": 0.7387,
+  "loss": 0.5046,
+  "grad_norm": 40.75,
+  "skipped": 6.0,
+  "hours": 2.8317
+ },
+ {
+  "step": 34,
+  "reward": 0.6982,
+  "loss": 0.5037,
+  "grad_norm": 43.25,
+  "skipped": 3.0,
+  "hours": 2.9001
+ },
+ {
+  "step": 35,
+  "reward": 0.6922,
+  "loss": 0.4991,
+  "grad_norm": 37.0,
+  "skipped": 2.0,
+  "hours": 2.9688
+ },
+ {
+  "step": 36,
+  "reward": 0.7284,
+  "loss": 0.5246,
+  "grad_norm": 39.25,
+  "skipped": 5.0,
+  "hours": 3.0426
+ },
+ {
+  "step": 37,
+  "reward": 0.6869,
+  "loss": 0.5016,
+  "grad_norm": 37.5,
+  "skipped": 8.0,
+  "hours": 3.1262
+ },
+ {
+  "step": 38,
+  "reward": 0.6921,
+  "loss": 0.5072,
+  "grad_norm": 38.75,
+  "skipped": 9.0,
+  "hours": 3.2135
+ },
+ {
+  "step": 39,
+  "reward": 0.7577,
+  "loss": 0.5062,
+  "grad_norm": 42.25,
+  "skipped": 5.0,
+  "hours": 3.2883
+ },
+ {
+  "step": 40,
+  "reward": 0.772,
+  "loss": 0.5567,
+  "grad_norm": 42.0,
+  "skipped": 3.0,
+  "hours": 3.358
+ },
+ {
+  "step": 41,
+  "reward": 0.6957,
+  "loss": 0.4967,
+  "grad_norm": 35.25,
+  "skipped": 9.0,
+  "hours": 3.449
+ },
+ {
+  "step": 42,
+  "reward": 0.7447,
+  "loss": 0.5484,
+  "grad_norm": 38.0,
+  "skipped": 2.0,
+  "hours": 3.5171
+ },
+ {
+  "step": 43,
+  "reward": 0.7777,
+  "loss": 0.4843,
+  "grad_norm": 39.0,
+  "skipped": 5.0,
+  "hours": 3.5955
+ },
+ {
+  "step": 44,
+  "reward": 0.7396,
+  "loss": 0.4855,
+  "grad_norm": 34.25,
+  "skipped": 9.0,
+  "hours": 3.6869
+ },
+ {
+  "step": 45,
+  "reward": 0.7017,
+  "loss": 0.5021,
+  "grad_norm": 36.0,
+  "skipped": 7.0,
+  "hours": 3.7724
+ },
+ {
+  "step": 46,
+  "reward": 0.7484,
+  "loss": 0.5295,
+  "grad_norm": 36.25,
+  "skipped": 13.0,
+  "hours": 3.8745
+ },
+ {
+  "step": 47,
+  "reward": 0.7715,
+  "loss": 0.509,
+  "grad_norm": 38.25,
+  "skipped": 1.0,
+  "hours": 3.9401
+ },
+ {
+  "step": 48,
+  "reward": 0.6804,
+  "loss": 0.5244,
+  "grad_norm": 41.75,
+  "skipped": 4.0,
+  "hours": 4.0141
+ },
+ {
+  "step": 49,
+  "reward": 0.719,
+  "loss": 0.5255,
+  "grad_norm": 41.0,
+  "skipped": 6.0,
+  "hours": 4.0923
+ },
+ {
+  "step": 50,
+  "reward": 0.7315,
+  "loss": 0.5322,
+  "grad_norm": 41.75,
+  "skipped": 3.0,
+  "hours": 4.1703
+ },
+ {
+  "step": 51,
+  "reward": 0.8674,
+  "loss": 0.4796,
+  "grad_norm": 36.0,
+  "skipped": 8.0,
+  "hours": 4.2496
+ },
+ {
+  "step": 52,
+  "reward": 0.7524,
+  "loss": 0.5105,
+  "grad_norm": 38.75,
+  "skipped": 8.0,
+  "hours": 4.3318
+ },
+ {
+  "step": 53,
+  "reward": 0.8579,
+  "loss": 0.5421,
+  "grad_norm": 44.0,
+  "skipped": 4.0,
+  "hours": 4.4
+ },
+ {
+  "step": 54,
+  "reward": 0.7371,
+  "loss": 0.5172,
+  "grad_norm": 41.75,
+  "skipped": 3.0,
+  "hours": 4.4708
+ },
+ {
+  "step": 55,
+  "reward": 0.8507,
+  "loss": 0.4967,
+  "grad_norm": 38.75,
+  "skipped": 3.0,
+  "hours": 4.5383
+ },
+ {
+  "step": 56,
+  "reward": 0.736,
+  "loss": 0.4824,
+  "grad_norm": 32.75,
+  "skipped": 10.0,
+  "hours": 4.6356
+ },
+ {
+  "step": 57,
+  "reward": 0.8024,
+  "loss": 0.4636,
+  "grad_norm": 39.25,
+  "skipped": 12.0,
+  "hours": 4.7335
+ },
+ {
+  "step": 58,
+  "reward": 0.7256,
+  "loss": 0.4706,
+  "grad_norm": 34.5,
+  "skipped": 9.0,
+  "hours": 4.8212
+ },
+ {
+  "step": 59,
+  "reward": 0.7137,
+  "loss": 0.5395,
+  "grad_norm": 50.75,
+  "skipped": 7.0,
+  "hours": 4.8962
+ },
+ {
+  "step": 60,
+  "reward": 0.7736,
+  "loss": 0.5151,
+  "grad_norm": 44.5,
+  "skipped": 6.0,
+  "hours": 4.9699
+ },
+ {
+  "step": 61,
+  "reward": 0.6907,
+  "loss": 0.5551,
+  "grad_norm": 43.0,
+  "skipped": 9.0,
+  "hours": 5.0581
+ },
+ {
+  "step": 62,
+  "reward": 0.763,
+  "loss": 0.4925,
+  "grad_norm": 40.75,
+  "skipped": 4.0,
+  "hours": 5.1319
+ },
+ {
+  "step": 63,
+  "reward": 0.7182,
+  "loss": 0.5386,
+  "grad_norm": 40.25,
+  "skipped": 11.0,
+  "hours": 5.2317
+ },
+ {
+  "step": 64,
+  "reward": 0.7636,
+  "loss": 0.5414,
+  "grad_norm": 39.75,
+  "skipped": 6.0,
+  "hours": 5.3115
+ },
+ {
+  "step": 65,
+  "reward": 0.6904,
+  "loss": 0.6319,
+  "grad_norm": 44.75,
+  "skipped": 4.0,
+  "hours": 5.3822
+ },
+ {
+  "step": 66,
+  "reward": 0.6822,
+  "loss": 0.51,
+  "grad_norm": 43.25,
+  "skipped": 7.0,
+  "hours": 5.4629
+ },
+ {
+  "step": 67,
+  "reward": 0.7653,
+  "loss": 0.5254,
+  "grad_norm": 45.0,
+  "skipped": 7.0,
+  "hours": 5.5468
+ },
+ {
+  "step": 68,
+  "reward": 0.7877,
+  "loss": 0.5555,
+  "grad_norm": 45.0,
+  "skipped": 12.0,
+  "hours": 5.6389
+ },
+ {
+  "step": 69,
+  "reward": 0.7584,
+  "loss": 0.5585,
+  "grad_norm": 51.5,
+  "skipped": 3.0,
+  "hours": 5.7058
+ },
+ {
+  "step": 70,
+  "reward": 0.7961,
+  "loss": 0.5184,
+  "grad_norm": 42.25,
+  "skipped": 13.0,
+  "hours": 5.8025
+ },
+ {
+  "step": 71,
+  "reward": 0.7658,
+  "loss": 0.5133,
+  "grad_norm": 39.75,
+  "skipped": 16.0,
+  "hours": 5.9124
+ },
+ {
+  "step": 72,
+  "reward": 0.8681,
+  "loss": 0.5554,
+  "grad_norm": 39.0,
+  "skipped": 9.0,
+  "hours": 5.9916
+ },
+ {
+  "step": 73,
+  "reward": 0.9288,
+  "loss": 0.5402,
+  "grad_norm": 45.0,
+  "skipped": 6.0,
+  "hours": 6.0548
+ },
+ {
+  "step": 74,
+  "reward": 0.8107,
+  "loss": 0.5688,
+  "grad_norm": 37.75,
+  "skipped": 5.0,
+  "hours": 6.1201
+ },
+ {
+  "step": 75,
+  "reward": 0.7665,
+  "loss": 0.5116,
+  "grad_norm": 40.0,
+  "skipped": 5.0,
+  "hours": 6.1942
+ },
+ {
+  "step": 76,
+  "reward": 0.8339,
+  "loss": 0.5462,
+  "grad_norm": 42.75,
+  "skipped": 6.0,
+  "hours": 6.2646
+ },
+ {
+  "step": 77,
+  "reward": 0.78,
+  "loss": 0.4957,
+  "grad_norm": 39.5,
+  "skipped": 6.0,
+  "hours": 6.344
+ },
+ {
+  "step": 78,
+  "reward": 0.748,
+  "loss": 0.4938,
+  "grad_norm": 33.5,
+  "skipped": 3.0,
+  "hours": 6.4146
+ },
+ {
+  "step": 79,
+  "reward": 0.7753,
+  "loss": 0.4973,
+  "grad_norm": 45.0,
+  "skipped": 4.0,
+  "hours": 6.4846
+ },
+ {
+  "step": 80,
+  "reward": 0.8229,
+  "loss": 0.5035,
+  "grad_norm": 43.5,
+  "skipped": 11.0,
+  "hours": 6.571
+ },
+ {
+  "step": 81,
+  "reward": 0.8882,
+  "loss": 0.5548,
+  "grad_norm": 46.0,
+  "skipped": 13.0,
+  "hours": 6.666
+ },
+ {
+  "step": 82,
+  "reward": 0.8126,
+  "loss": 0.5618,
+  "grad_norm": 42.0,
+  "skipped": 7.0,
+  "hours": 6.7433
+ },
+ {
+  "step": 83,
+  "reward": 0.8359,
+  "loss": 0.5362,
+  "grad_norm": 44.75,
+  "skipped": 6.0,
+  "hours": 6.8118
+ },
+ {
+  "step": 84,
+  "reward": 0.8051,
+  "loss": 0.5041,
+  "grad_norm": 37.25,
+  "skipped": 8.0,
+  "hours": 6.8935
+ },
+ {
+  "step": 85,
+  "reward": 0.8701,
+  "loss": 0.5185,
+  "grad_norm": 43.0,
+  "skipped": 11.0,
+  "hours": 6.9804
+ },
+ {
+  "step": 86,
+  "reward": 0.8372,
+  "loss": 0.5153,
+  "grad_norm": 38.0,
+  "skipped": 11.0,
+  "hours": 7.0702
+ },
+ {
+  "step": 87,
+  "reward": 0.7888,
+  "loss": 0.5076,
+  "grad_norm": 43.0,
+  "skipped": 6.0,
+  "hours": 7.1442
+ },
+ {
+  "step": 88,
+  "reward": 0.7338,
+  "loss": 0.5408,
+  "grad_norm": 36.25,
+  "skipped": 10.0,
+  "hours": 7.2301
+ },
+ {
+  "step": 89,
+  "reward": 0.7456,
+  "loss": 0.5605,
+  "grad_norm": 40.5,
+  "skipped": 3.0,
+  "hours": 7.2964
+ },
+ {
+  "step": 90,
+  "reward": 0.7927,
+  "loss": 0.4628,
+  "grad_norm": 38.25,
+  "skipped": 6.0,
+  "hours": 7.3713
+ },
+ {
+  "step": 91,
+  "reward": 0.7156,
+  "loss": 0.4988,
+  "grad_norm": 35.25,
+  "skipped": 8.0,
+  "hours": 7.4506
+ },
+ {
+  "step": 92,
+  "reward": 0.8042,
+  "loss": 0.5127,
+  "grad_norm": 45.75,
+  "skipped": 9.0,
+  "hours": 7.5322
+ },
+ {
+  "step": 93,
+  "reward": 0.6486,
+  "loss": 0.5233,
+  "grad_norm": 35.75,
+  "skipped": 8.0,
+  "hours": 7.6163
+ },
+ {
+  "step": 94,
+  "reward": 0.756,
+  "loss": 0.5136,
+  "grad_norm": 42.5,
+  "skipped": 5.0,
+  "hours": 7.6781
+ },
+ {
+  "step": 95,
+  "reward": 0.7276,
+  "loss": 0.5109,
+  "grad_norm": 42.75,
+  "skipped": 15.0,
+  "hours": 7.787
+ },
+ {
+  "step": 96,
+  "reward": 0.8388,
+  "loss": 0.4892,
+  "grad_norm": 49.5,
+  "skipped": 11.0,
+  "hours": 7.8732
+ },
+ {
+  "step": 97,
+  "reward": 0.8415,
+  "loss": 0.4987,
+  "grad_norm": 38.5,
+  "skipped": 5.0,
+  "hours": 7.9398
+ },
+ {
+  "step": 98,
+  "reward": 0.7949,
+  "loss": 0.4533,
+  "grad_norm": 39.25,
+  "skipped": 2.0,
+  "hours": 8.0002
+ },
+ {
+  "step": 99,
+  "reward": 0.7859,
+  "loss": 0.4954,
+  "grad_norm": 38.25,
+  "skipped": 17.0,
+  "hours": 8.1113
+ },
+ {
+  "step": 100,
+  "reward": 0.7816,
+  "loss": 0.4163,
+  "grad_norm": 33.25,
+  "skipped": 12.0,
+  "hours": 8.2144
+ },
+ {
+  "step": 101,
+  "reward": 0.8078,
+  "loss": 0.5457,
+  "grad_norm": 38.25,
+  "skipped": 4.0,
+  "hours": 8.2857
+ },
+ {
+  "step": 102,
+  "reward": 0.7099,
+  "loss": 0.4917,
+  "grad_norm": 33.0,
+  "skipped": 5.0,
+  "hours": 8.3546
+ },
+ {
+  "step": 103,
+  "reward": 0.7862,
+  "loss": 0.5006,
+  "grad_norm": 31.875,
+  "skipped": 6.0,
+  "hours": 8.4394
+ },
+ {
+  "step": 104,
+  "reward": 0.7859,
+  "loss": 0.4635,
+  "grad_norm": 40.75,
+  "skipped": 10.0,
+  "hours": 8.5257
+ },
+ {
+  "step": 105,
+  "reward": 0.7277,
+  "loss": 0.4921,
+  "grad_norm": 37.5,
+  "skipped": 4.0,
+  "hours": 8.597
+ },
+ {
+  "step": 106,
+  "reward": 0.8285,
+  "loss": 0.4467,
+  "grad_norm": 39.5,
+  "skipped": 5.0,
+  "hours": 8.6679
+ },
+ {
+  "step": 107,
+  "reward": 0.7649,
+  "loss": 0.5031,
+  "grad_norm": 38.0,
+  "skipped": 7.0,
+  "hours": 8.742
+ },
+ {
+  "step": 108,
+  "reward": 0.7293,
+  "loss": 0.4981,
+  "grad_norm": 39.0,
+  "skipped": 8.0,
+  "hours": 8.8192
+ },
+ {
+  "step": 109,
+  "reward": 0.7444,
+  "loss": 0.4865,
+  "grad_norm": 33.5,
+  "skipped": 7.0,
+  "hours": 8.8971
+ },
+ {
+  "step": 110,
+  "reward": 0.723,
+  "loss": 0.5034,
+  "grad_norm": 33.5,
+  "skipped": 5.0,
+  "hours": 8.9659
+ },
+ {
+  "step": 111,
+  "reward": 0.8214,
+  "loss": 0.4373,
+  "grad_norm": 35.0,
+  "skipped": 6.0,
+  "hours": 9.0368
+ },
+ {
+  "step": 112,
+  "reward": 0.791,
+  "loss": 0.5054,
+  "grad_norm": 38.25,
+  "skipped": 4.0,
+  "hours": 9.1094
+ },
+ {
+  "step": 113,
+  "reward": 0.7319,
+  "loss": 0.4459,
+  "grad_norm": 38.5,
+  "skipped": 9.0,
+  "hours": 9.1903
+ },
+ {
+  "step": 114,
+  "reward": 0.7486,
+  "loss": 0.4379,
+  "grad_norm": 32.5,
+  "skipped": 9.0,
+  "hours": 9.2696
+ },
+ {
+  "step": 115,
+  "reward": 0.7488,
+  "loss": 0.4825,
+  "grad_norm": 34.75,
+  "skipped": 3.0,
+  "hours": 9.3334
+ },
+ {
+  "step": 116,
+  "reward": 0.7829,
+  "loss": 0.4416,
+  "grad_norm": 35.5,
+  "skipped": 6.0,
+  "hours": 9.4108
+ },
+ {
+  "step": 117,
+  "reward": 0.833,
+  "loss": 0.4511,
+  "grad_norm": 41.5,
+  "skipped": 8.0,
+  "hours": 9.4863
+ },
+ {
+  "step": 118,
+  "reward": 0.7026,
+  "loss": 0.4624,
+  "grad_norm": 44.0,
+  "skipped": 3.0,
+  "hours": 9.5514
+ },
+ {
+  "step": 119,
+  "reward": 0.7875,
+  "loss": 0.4948,
+  "grad_norm": 35.0,
+  "skipped": 10.0,
+  "hours": 9.6415
+ },
+ {
+  "step": 120,
+  "reward": 0.6595,
+  "loss": 0.5007,
+  "grad_norm": 33.75,
+  "skipped": 13.0,
+  "hours": 9.7469
+ },
+ {
+  "step": 121,
+  "reward": 0.833,
+  "loss": 0.4789,
+  "grad_norm": 44.75,
+  "skipped": 15.0,
+  "hours": 9.8457
+ },
+ {
+  "step": 122,
+  "reward": 0.807,
+  "loss": 0.4382,
+  "grad_norm": 42.5,
+  "skipped": 6.0,
+  "hours": 9.916
+ },
+ {
+  "step": 123,
+  "reward": 0.7877,
+  "loss": 0.4472,
+  "grad_norm": 35.0,
+  "skipped": 8.0,
+  "hours": 9.9907
+ },
+ {
+  "step": 124,
+  "reward": 0.7594,
+  "loss": 0.4261,
+  "grad_norm": 34.25,
+  "skipped": 14.0,
+  "hours": 10.0931
+ },
+ {
+  "step": 125,
+  "reward": 0.8108,
+  "loss": 0.4615,
+  "grad_norm": 30.125,
+  "skipped": 5.0,
+  "hours": 10.1716
+ },
+ {
+  "step": 126,
+  "reward": 0.7559,
+  "loss": 0.5275,
+  "grad_norm": 34.5,
+  "skipped": 5.0,
+  "hours": 10.2435
+ },
+ {
+  "step": 127,
+  "reward": 0.6546,
+  "loss": 0.4538,
+  "grad_norm": 34.75,
+  "skipped": 12.0,
+  "hours": 10.3367
+ },
+ {
+  "step": 128,
+  "reward": 0.7532,
+  "loss": 0.4378,
+  "grad_norm": 28.625,
+  "skipped": 3.0,
+  "hours": 10.4057
+ },
+ {
+  "step": 129,
+  "reward": 0.8406,
+  "loss": 0.463,
+  "grad_norm": 31.75,
+  "skipped": 12.0,
+  "hours": 10.4942
+ },
+ {
+  "step": 130,
+  "reward": 0.5814,
+  "loss": 0.4133,
+  "grad_norm": 30.375,
+  "skipped": 15.0,
+  "hours": 10.6042
+ },
+ {
+  "step": 131,
+  "reward": 0.7827,
+  "loss": 0.4506,
+  "grad_norm": 29.75,
+  "skipped": 6.0,
+  "hours": 10.6739
+ },
+ {
+  "step": 132,
+  "reward": 0.7657,
+  "loss": 0.4663,
+  "grad_norm": 34.75,
+  "skipped": 13.0,
+  "hours": 10.7664
+ },
+ {
+  "step": 133,
+  "reward": 0.7784,
+  "loss": 0.4414,
+  "grad_norm": 41.5,
+  "skipped": 11.0,
+  "hours": 10.8531
+ },
+ {
+  "step": 134,
+  "reward": 0.8528,
+  "loss": 0.4587,
+  "grad_norm": 42.25,
+  "skipped": 9.0,
+  "hours": 10.9323
+ },
+ {
+  "step": 135,
+  "reward": 0.8437,
+  "loss": 0.4627,
+  "grad_norm": 31.5,
+  "skipped": 7.0,
+  "hours": 11.0088
+ },
+ {
+  "step": 136,
+  "reward": 0.7551,
+  "loss": 0.4556,
+  "grad_norm": 29.875,
+  "skipped": 7.0,
+  "hours": 11.0824
+ },
+ {
+  "step": 137,
+  "reward": 0.8232,
+  "loss": 0.4237,
+  "grad_norm": 33.25,
+  "skipped": 8.0,
+  "hours": 11.1595
+ },
+ {
+  "step": 138,
+  "reward": 0.806,
+  "loss": 0.412,
+  "grad_norm": 29.5,
+  "skipped": 6.0,
+  "hours": 11.2353
+ },
+ {
+  "step": 139,
+  "reward": 0.8322,
+  "loss": 0.4021,
+  "grad_norm": 27.0,
+  "skipped": 5.0,
+  "hours": 11.3065
+ },
+ {
+  "step": 140,
+  "reward": 0.7261,
+  "loss": 0.4465,
+  "grad_norm": 49.75,
+  "skipped": 10.0,
+  "hours": 11.3874
+ },
+ {
+  "step": 141,
+  "reward": 0.7706,
+  "loss": 0.4708,
+  "grad_norm": 35.5,
+  "skipped": 10.0,
+  "hours": 11.4783
+ },
+ {
+  "step": 142,
+  "reward": 0.8052,
+  "loss": 0.4938,
+  "grad_norm": 29.625,
+  "skipped": 13.0,
+  "hours": 11.5724
+ },
+ {
+  "step": 143,
+  "reward": 0.8131,
+  "loss": 0.4762,
+  "grad_norm": 35.75,
+  "skipped": 12.0,
+  "hours": 11.6561
+ },
+ {
+  "step": 144,
+  "reward": 0.7926,
+  "loss": 0.4402,
+  "grad_norm": 32.75,
+  "skipped": 5.0,
+  "hours": 11.7299
+ },
+ {
+  "step": 145,
+  "reward": 0.9072,
+  "loss": 0.4103,
+  "grad_norm": 29.125,
+  "skipped": 7.0,
+  "hours": 11.7993
+ },
+ {
+  "step": 146,
+  "reward": 0.8119,
+  "loss": 0.4234,
+  "grad_norm": 28.375,
+  "skipped": 9.0,
+  "hours": 11.8806
+ },
+ {
+  "step": 147,
+  "reward": 0.7002,
+  "loss": 0.4751,
+  "grad_norm": 32.5,
+  "skipped": 4.0,
+  "hours": 11.9524
+ },
+ {
+  "step": 148,
+  "reward": 0.7989,
+  "loss": 0.4684,
+  "grad_norm": 39.75,
+  "skipped": 10.0,
+  "hours": 12.0338
+ },
+ {
+  "step": 149,
+  "reward": 0.794,
+  "loss": 0.4197,
+  "grad_norm": 25.875,
+  "skipped": 15.0,
+  "hours": 12.1346
+ },
+ {
+  "step": 150,
+  "reward": 0.7906,
+  "loss": 0.4701,
+  "grad_norm": 45.75,
+  "skipped": 9.0,
+  "hours": 12.2179
+ },
+ {
+  "step": 151,
+  "reward": 0.8123,
+  "loss": 0.4511,
+  "grad_norm": 31.0,
+  "skipped": 8.0,
+  "hours": 12.2948
+ },
+ {
+  "step": 152,
+  "reward": 0.8441,
+  "loss": 0.4885,
+  "grad_norm": 34.75,
+  "skipped": 9.0,
+  "hours": 12.3693
+ },
+ {
+  "step": 153,
+  "reward": 0.8205,
+  "loss": 0.4624,
+  "grad_norm": 36.5,
+  "skipped": 3.0,
+  "hours": 12.4303
+ },
+ {
+  "step": 154,
+  "reward": 0.8497,
+  "loss": 0.4431,
+  "grad_norm": 36.25,
+  "skipped": 6.0,
+  "hours": 12.5017
+ },
+ {
+  "step": 155,
+  "reward": 0.8877,
+  "loss": 0.4195,
+  "grad_norm": 28.375,
+  "skipped": 17.0,
+  "hours": 12.6012
+ },
+ {
+  "step": 156,
+  "reward": 0.7289,
+  "loss": 0.4461,
+  "grad_norm": 37.5,
+  "skipped": 10.0,
+  "hours": 12.6876
+ },
+ {
+  "step": 157,
+  "reward": 0.7907,
+  "loss": 0.4319,
+  "grad_norm": 33.75,
+  "skipped": 6.0,
+  "hours": 12.7645
+ },
+ {
+  "step": 158,
+  "reward": 0.7816,
+  "loss": 0.4312,
+  "grad_norm": 28.25,
+  "skipped": 0.0,
+  "hours": 12.819
+ },
+ {
+  "step": 159,
+  "reward": 0.8683,
+  "loss": 0.4397,
+  "grad_norm": 35.75,
+  "skipped": 7.0,
+  "hours": 12.8908
+ },
+ {
+  "step": 160,
+  "reward": 0.7958,
+  "loss": 0.4228,
+  "grad_norm": 34.75,
+  "skipped": 8.0,
+  "hours": 12.9657
+ },
+ {
+  "step": 161,
+  "reward": 0.8131,
+  "loss": 0.3986,
+  "grad_norm": 33.25,
+  "skipped": 17.0,
+  "hours": 13.0754
+ },
+ {
+  "step": 162,
+  "reward": 0.8316,
+  "loss": 0.4584,
+  "grad_norm": 31.75,
+  "skipped": 13.0,
+  "hours": 13.1755
+ },
+ {
+  "step": 163,
+  "reward": 0.7235,
+  "loss": 0.4654,
+  "grad_norm": 31.125,
+  "skipped": 11.0,
+  "hours": 13.2662
+ },
+ {
+  "step": 164,
+  "reward": 0.8649,
+  "loss": 0.4565,
+  "grad_norm": 44.25,
+  "skipped": 2.0,
+  "hours": 13.3171
+ },
+ {
+  "step": 165,
+  "reward": 0.7993,
+  "loss": 0.4,
+  "grad_norm": 30.0,
+  "skipped": 9.0,
+  "hours": 13.401
+ },
+ {
+  "step": 166,
+  "reward": 0.8375,
+  "loss": 0.4121,
+  "grad_norm": 36.5,
+  "skipped": 6.0,
+  "hours": 13.4636
+ },
+ {
+  "step": 167,
+  "reward": 0.8579,
+  "loss": 0.447,
+  "grad_norm": 29.875,
+  "skipped": 10.0,
+  "hours": 13.5424
+ },
+ {
+  "step": 168,
+  "reward": 0.8212,
+  "loss": 0.4281,
+  "grad_norm": 40.25,
+  "skipped": 7.0,
+  "hours": 13.612
+ },
+ {
+  "step": 169,
+  "reward": 0.7964,
+  "loss": 0.4611,
+  "grad_norm": 40.0,
+  "skipped": 6.0,
+  "hours": 13.6805
+ },
+ {
+  "step": 170,
+  "reward": 0.8237,
+  "loss": 0.4574,
+  "grad_norm": 30.5,
+  "skipped": 8.0,
+  "hours": 13.7583
+ },
+ {
+  "step": 171,
+  "reward": 0.9372,
+  "loss": 0.4433,
+  "grad_norm": 36.75,
+  "skipped": 17.0,
+  "hours": 13.8522
+ },
+ {
+  "step": 172,
+  "reward": 0.8402,
+  "loss": 0.4379,
+  "grad_norm": 37.5,
+  "skipped": 7.0,
+  "hours": 13.9205
+ },
+ {
+  "step": 173,
+  "reward": 0.8475,
+  "loss": 0.4549,
+  "grad_norm": 41.75,
+  "skipped": 3.0,
+  "hours": 13.9766
+ },
+ {
+  "step": 174,
+  "reward": 0.8402,
+  "loss": 0.4666,
+  "grad_norm": 30.75,
+  "skipped": 9.0,
+  "hours": 14.0594
+ },
+ {
+  "step": 175,
+  "reward": 0.8261,
+  "loss": 0.3887,
+  "grad_norm": 33.25,
+  "skipped": 9.0,
+  "hours": 14.145
+ },
+ {
+  "step": 176,
+  "reward": 0.8043,
+  "loss": 0.3919,
+  "grad_norm": 26.25,
+  "skipped": 10.0,
+  "hours": 14.2285
+ },
+ {
+  "step": 177,
+  "reward": 0.7757,
+  "loss": 0.396,
+  "grad_norm": 31.125,
+  "skipped": 15.0,
+  "hours": 14.3315
+ },
+ {
+  "step": 178,
+  "reward": 0.8243,
+  "loss": 0.3996,
+  "grad_norm": 29.0,
+  "skipped": 4.0,
+  "hours": 14.3948
+ },
+ {
+  "step": 179,
+  "reward": 0.7893,
+  "loss": 0.4135,
+  "grad_norm": 28.75,
+  "skipped": 7.0,
+  "hours": 14.4748
+ },
+ {
+  "step": 180,
+  "reward": 0.7729,
+  "loss": 0.4214,
+  "grad_norm": 42.25,
+  "skipped": 12.0,
+  "hours": 14.5655
+ },
+ {
+  "step": 181,
+  "reward": 0.8249,
+  "loss": 0.5108,
+  "grad_norm": 28.625,
+  "skipped": 11.0,
+  "hours": 14.6522
+ },
+ {
+  "step": 182,
+  "reward": 0.8175,
+  "loss": 0.4477,
+  "grad_norm": 43.25,
+  "skipped": 4.0,
+  "hours": 14.7173
+ },
+ {
+  "step": 183,
+  "reward": 0.8384,
+  "loss": 0.3937,
+  "grad_norm": 29.125,
+  "skipped": 10.0,
+  "hours": 14.7959
+ },
+ {
+  "step": 184,
+  "reward": 0.8402,
+  "loss": 0.4133,
+  "grad_norm": 30.5,
+  "skipped": 3.0,
+  "hours": 14.8587
+ },
+ {
+  "step": 185,
+  "reward": 0.874,
+  "loss": 0.4062,
+  "grad_norm": 35.0,
+  "skipped": 11.0,
+  "hours": 14.9331
+ },
+ {
+  "step": 186,
+  "reward": 0.7695,
+  "loss": 0.4381,
+  "grad_norm": 30.375,
+  "skipped": 12.0,
+  "hours": 15.023
+ },
+ {
+  "step": 187,
+  "reward": 0.8939,
+  "loss": 0.3816,
+  "grad_norm": 32.25,
+  "skipped": 18.0,
+  "hours": 15.1212
+ },
+ {
+  "step": 188,
+  "reward": 0.8863,
+  "loss": 0.424,
+  "grad_norm": 31.375,
+  "skipped": 8.0,
+  "hours": 15.1915
+ },
+ {
+  "step": 189,
+  "reward": 0.8396,
+  "loss": 0.3653,
+  "grad_norm": 26.5,
+  "skipped": 14.0,
+  "hours": 15.285
+ },
+ {
+  "step": 190,
+  "reward": 0.7657,
+  "loss": 0.4818,
+  "grad_norm": 30.0,
+  "skipped": 6.0,
+  "hours": 15.3475
+ },
+ {
+  "step": 191,
+  "reward": 0.8562,
+  "loss": 0.3821,
+  "grad_norm": 28.625,
+  "skipped": 9.0,
+  "hours": 15.4258
+ },
+ {
+  "step": 192,
+  "reward": 0.8396,
+  "loss": 0.3783,
+  "grad_norm": 33.25,
+  "skipped": 5.0,
+  "hours": 15.4861
+ },
+ {
+  "step": 193,
+  "reward": 0.8129,
+  "loss": 0.387,
+  "grad_norm": 34.5,
+  "skipped": 9.0,
+  "hours": 15.5638
+ },
+ {
+  "step": 194,
+  "reward": 0.7828,
+  "loss": 0.4514,
+  "grad_norm": 33.25,
+  "skipped": 16.0,
+  "hours": 15.6671
+ },
+ {
+  "step": 195,
+  "reward": 0.8181,
+  "loss": 0.403,
+  "grad_norm": 34.0,
+  "skipped": 13.0,
+  "hours": 15.7579
+ },
+ {
+  "step": 196,
+  "reward": 0.6844,
+  "loss": 0.4353,
+  "grad_norm": 34.75,
+  "skipped": 11.0,
+  "hours": 15.8461
+ },
+ {
+  "step": 197,
+  "reward": 0.8126,
+  "loss": 0.3726,
+  "grad_norm": 23.75,
+  "skipped": 13.0,
+  "hours": 15.9361
+ },
+ {
+  "step": 198,
+  "reward": 0.8549,
+  "loss": 0.4143,
+  "grad_norm": 40.75,
+  "skipped": 13.0,
+  "hours": 16.0258
+ },
+ {
+  "step": 199,
+  "reward": 0.8539,
+  "loss": 0.3857,
+  "grad_norm": 33.75,
+  "skipped": 12.0,
+  "hours": 16.1085
+ }
+]

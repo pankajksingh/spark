@@ -27,6 +27,18 @@ trainable parameters.
 
 *Topics: supervised fine-tuning, LoRA, chat templates, special tokens, TRL, PEFT.*
 
+### [Can a model teach itself? SDPO, and what it really learned](sdpo-self-distillation/)
+
+[![Open in molab](https://marimo.io/molab-shield.svg)](https://molab.marimo.io/github/pankajksingh/spark/blob/main/sdpo-self-distillation/sdpo.py)
+
+Train `Qwen3-1.7B` to spell words backward by learning from its own correct
+answers, with no stronger teacher. Accuracy on unseen words rises from 45% to
+61%. Then we read the responses, and find that it mostly learned to use the
+answer tag. The training run takes about 16 hours, so this notebook explores
+our saved results instead of retraining.
+
+*Topics: self-distillation, on-policy training, KL divergence, verifiers, evaluation.*
+
 ## License
 
 [MIT](LICENSE)
