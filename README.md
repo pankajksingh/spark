@@ -39,6 +39,18 @@ our saved results instead of retraining.
 
 *Topics: self-distillation, on-policy training, KL divergence, verifiers, evaluation.*
 
+### [The judge was right, but the model didn't improve: rejection sampling with a reward model](rejection-sampling/)
+
+[![Open in molab](https://marimo.io/molab-shield.svg)](https://molab.marimo.io/github/pankajksingh/spark/blob/main/rejection-sampling/rejection_sampling.py)
+
+Let `Qwen3-1.7B` answer 1,000 math questions 8 times each, keep the answers a
+reward model likes best, and train on them. The reward model is a good judge:
+given a real choice, it picks a right answer 93% of the time. But the trained
+models only tie with the original, and with controls trained on randomly chosen
+answers. The notebook explores our saved results, so it doesn't need a GPU.
+
+*Topics: rejection sampling, reward models, best-of-N, controls, evaluation.*
+
 ## License
 
 [MIT](LICENSE)

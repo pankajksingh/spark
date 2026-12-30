@@ -1,0 +1,406 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.26.1",
+    "script_metadata_hash": "82b22b1e357368164219b352ed9a437a"
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "c49ae1de340b57507699f9cfde3ab7f5",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"the-judge-was-right-but-the-model-didnt-improve-rejection-sampling-with-a-reward-model\">The judge was right, but the model didn't improve: rejection sampling with a reward model</h1>\n<span class=\"paragraph\">We let <code>Qwen/Qwen3-1.7B</code> answer 1,000 math questions, 8 times each. A second\nmodel scores every answer, we keep the best ones, and we train Qwen on them.\nThis is <strong>rejection sampling</strong>, one of the simplest ways to improve a model\nwith a reward model.</span>\n<span class=\"paragraph\">It rests on one assumption: that the second model knows a good answer when it\nsees one. So we check.</span>\n<span class=\"paragraph\">The story has four parts:</span>\n<ol>\n<li><strong>Setup:</strong> the questions, and the plain Python code that checks answers.</li>\n<li><strong>The method:</strong> generate, score, select, train.</li>\n<li><strong>Grading the grader:</strong> how often does it pick a right answer, and what\n   happens when it doesn't?</li>\n<li><strong>Did the model learn?</strong> Four trained models and the original, on 1,319\n   test questions.</li>\n</ol>\n<span class=\"paragraph\"><strong>How to run.</strong> Everything here loads from the saved results of our run, in\n<code>results/</code>, so you don't need a GPU. On an NVIDIA DGX Spark, generating and\nscoring the answers took about 84 minutes, and each training run about 8.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "035cb6b306386a576d6e00a5068d09c1",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"part-1-setup\">Part 1: Setup</h1>\n<h2 id=\"1-settings\">1. Settings</h2>\n<span class=\"paragraph\">The training code is the\n<a href=\"https://github.com/natolambert/rlhf-book/tree/main/code/rejection_sampling\" rel=\"noopener noreferrer\" target=\"_blank\">RLHF Book's rejection sampling example</a>,\nplus our own script, not included here, to save every test answer. There are two\nmodels, and only the small one is trained.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "4b62dca1524be4d56843005be07d807b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"2-the-questions-and-the-answer-key\">2. The questions and the answer key</h2>\n<span class=\"paragraph\"><a href=\"https://arxiv.org/abs/2110.14168\" rel=\"noopener noreferrer\" target=\"_blank\">GSM8K</a> is a set of grade-school math word\nproblems written by people. Each comes with a correct final number, which we\ncall the <strong>answer key</strong>.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Xref",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "SFPL",
+      "code_hash": "f195b1db8c23f8246389420d19e11062",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">To check an answer, we take the number in the last <code>\\boxed{}</code>, or the last\nnumber in the text if there is no box, and compare it with the key. This is\nordinary Python, not a model, and it never looks at the working.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "BYtC",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "RGSE",
+      "code_hash": "299fe2a83f0dfc4ff8ed495f8c76c85b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>Try it.</strong> Ravi's coins are worth $3.50, but the answer key says <code>350</code>,\nbecause it counts in cents. Change the box to <code>350</code>, click outside it, and\nwatch the verdict. Remember this one: it comes back later.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Kclp",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "emfo",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Hstk",
+      "code_hash": "a1346b20cf4c56270a262478680cc289",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"part-2-the-method\">Part 2: The method</h1>\n<h2 id=\"3-generate-score-select-train\">3. Generate, score, select, train</h2>\n<ol>\n<li><strong>Generate.</strong> Qwen answers each question 8 times. The answers differ because\n   each next word is drawn at random, in proportion to its probability.</li>\n<li><strong>Score.</strong> AceMath reads one question and one answer, and gives a single\n   number. Higher means better. It never sees the answer key, or the other 7\n   answers.</li>\n<li><strong>Select.</strong> We keep 1,000 of the 8,000 answers and throw the rest away.</li>\n<li><strong>Train.</strong> A fresh copy of Qwen is trained to imitate the answers we kept.\n   This is ordinary supervised fine-tuning. The scores are not used here: once\n   an answer is kept, it counts as much as any other.</li>\n</ol>\n<span class=\"paragraph\">We have an answer key, so why use AceMath at all? Because most tasks don't have\none. There is no key for \"write a helpful email\", so a reward model has to\njudge. GSM8K lets us use the same method somewhere we can check the judge.</span>\n<span class=\"paragraph\"><strong>Look around.</strong> Pick a question to see its 8 answers, best score first.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "nWHF",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "iLit",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "ZHCJ",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "ROlb",
+      "code_hash": "717c5b06e3c5ee37022fa44c265b33f6",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"4-four-ways-to-keep-1000-answers\">4. Four ways to keep 1,000 answers</h2>\n<span class=\"paragraph\">There are two natural ways to use the scores:</span>\n<ul>\n<li><strong><code>top_per_prompt</code></strong> keeps the best answer to each question.</li>\n<li><strong><code>top_k_overall</code></strong> keeps the 1,000 best answers from the whole pool. A\n  question can appear up to 8 times, or not at all.</li>\n</ul>\n<span class=\"paragraph\">Each needs a control that makes the same kind of choice without the scores.\n<strong><code>random_per_prompt</code></strong> and <strong><code>random_k_overall</code></strong> do that. If a judged\nselection can't beat its control, the judge isn't helping.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "qnkX",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "TqIu",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Vxnm",
+      "code_hash": "7b4634ed680fc628e2696913eaf767ff",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">The judge makes a clear difference to the training data. <code>top_per_prompt</code> has\n65 wrong answers against 160 for its control. <code>top_k_overall</code> has only 17, but\nit covers just 288 of the 1,000 questions.</span>\n<span class=\"paragraph\">We guessed that those 288 would be the easy ones. They aren't, particularly:\nQwen got all 8 answers right on 199 of them (69%), about the same as for all\nthe questions (70%).</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "DnEU",
+      "code_hash": "681c9758cf83151c5824e6187d369486",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"part-3-grading-the-grader\">Part 3: Grading the grader</h1>\n<h2 id=\"5-be-the-judge\">5. Be the judge</h2>\n<blockquote>\n<span class=\"paragraph\">Dan owns an ice cream shop and every sixth customer gets a free ice cream\ncone. Cones cost $2 each. If he sold $100 worth of cones, how many free ones\ndid he give away?</span>\n</blockquote>\n<span class=\"paragraph\">Two of Qwen's answers, shortened:</span>\n<ul>\n<li><strong>A:</strong> $100 / $2 = 50 cones sold. Every 6th customer gets a free one, and\n  50 / 6 = 8.33, so he gave away <strong>8</strong>.</li>\n<li><strong>B:</strong> For every free cone, he sells 5. He sold 50, and 50 / 5 = 10, so he\n  gave away <strong>10</strong>.</li>\n</ul></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ulZA",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "ecfG",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Pvdt",
+      "code_hash": "c910eea5830099ff5a742da1dcaf0be7",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"6-how-often-is-the-judge-right\">6. How often is the judge right?</h2>\n<span class=\"paragraph\">We can only learn about the judge from <strong>mixed</strong> questions, where Qwen gave\nboth right and wrong answers. If all 8 are right it can't go wrong, and if all\n8 are wrong it can't go right.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ZBYS",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "aLJB",
+      "code_hash": "e3c04a1f2beeb2fe54ce69f54da9dce0",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">There is a simpler judge to compare with: let the answers <strong>vote</strong>, and take the\nmost common one. The chart shows how accurate the training data would be for each\nway of choosing one answer per question, if we had generated only the first N.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "nHfw",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "xXTn",
+      "code_hash": "199d9685f08a364ed381e2c90f6d481e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">AceMath gets most of what a perfect judge would, and clearly beats voting. Voting\ncan only find the right answer when Qwen usually gets it right. AceMath can\nsometimes spot a right answer that is outnumbered.</span>\n<span class=\"paragraph\">Even a perfect judge stops at 95.2%, because 48 questions had no right answer to\npick. <code>top_per_prompt</code> keeps one of those wrong answers anyway.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "AjVT",
+      "code_hash": "e5ea67a7c3f692c7abe02cb694531174",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"7-the-17-misses\">7. The 17 misses</h2>\n<span class=\"paragraph\">On 17 mixed questions AceMath preferred a wrong answer. We read all of them. In\n9, the answer it picked is simply wrong. In the other 8, we think the answer can\nbe defended, and the question or the key is part of the problem.</span>\n<span class=\"paragraph\">These verdicts are our own reading, and some are close calls. Read a few and see\nwhether you agree.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "pHFh",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "NCOB",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "aqbW",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "TRpd",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "TXez",
+      "code_hash": "e321de4e64ce7c581f70f678cc186410",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">So the 93.3% we measured is itself judged by something imperfect. We only read the\nmisses, though. There may also be picks that matched the key with bad reasoning,\nwhich would push the number the other way.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "dNNg",
+      "code_hash": "4f253bfa08c89f111a7d3841f60a46cd",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"part-4-did-the-model-learn\">Part 4: Did the model learn?</h1>\n<h2 id=\"8-test-accuracy\">8. Test accuracy</h2>\n<span class=\"paragraph\">We trained four copies of Qwen, one on each selection. Then all four, and the\noriginal, answered GSM8K's 1,319 test questions. Training never used these, and\nAceMath plays no part: only the answer key counts.</span>\n<span class=\"paragraph\">The bars show 95% confidence intervals.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "yCnT",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "wlCL",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "kqZH",
+      "code_hash": "f57a3e4ad7b06a71f22a7148ff218775",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>It's a tie.</strong> All five models land between 81.7% and 82.6%, and the intervals\noverlap almost completely. The highest score belongs to <code>random_per_prompt</code>, a\ncontrol that never looked at AceMath's scores.</span>\n<span class=\"paragraph\">The models also mostly succeed and fail on the same questions: all five got 971\nright and all five got 138 wrong. Only the other 210 can tell them apart.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "wAgl",
+      "code_hash": "b8f1fafb8343ec7ac807024293b0115c",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"9-question-by-question\">9. Question by question</h2>\n<span class=\"paragraph\">Every model answered the same questions, so we can compare them more closely than\ntwo percentages allow. Questions where both are right, or both are wrong, say\nnothing about which is better. So we count only those where <strong>one</strong> was right.</span>\n<span class=\"paragraph\">If two models were equally good, those would split about evenly. The p-value is how\noften a split at least this uneven would happen by chance (an exact McNemar test).\nWe make six comparisons, so one low value alone isn't strong evidence.</span>\n<span class=\"paragraph\">Here there are no low values. Choosing with AceMath didn't measurably beat choosing\nat random, and no trained model measurably beat the original.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "rEll",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "dGlV",
+      "code_hash": "d69c2560bbb1522c39105646f98f629b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>Read them yourself.</strong> Choose two models to list the questions where only one was\nright, then a question to read both answers.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "SdmI",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "lgWD",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "yOPj",
+      "code_hash": "b11201a978d3fc071f25efe4e8860f97",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"10-takeaways\">10. Takeaways</h2>\n<span class=\"paragraph\"><strong>The judge worked, but the model didn't measurably improve.</strong> AceMath raised the\nshare of right answers in the training data from 84.0% to 93.5%\n(<code>random_per_prompt</code> against <code>top_per_prompt</code>). Test accuracy didn't follow: 82.6%\nagainst 82.3%.</span>\n<span class=\"paragraph\">That doesn't prove the effect is zero. For that pair, the 95% interval for the gain\nfrom using the judge runs from about -2.0 to +1.3 points, so a small gain could\nstill be hiding. We also trained each model only once.</span>\n<span class=\"paragraph\">Why might it not have helped? We haven't tested these, but they fit what we saw:</span>\n<ul>\n<li><strong>There was little to fix.</strong> Qwen got all 8 answers right on 697 of the 1,000\n  questions, so on those the judge had no wrong answers to avoid.</li>\n<li><strong>The answers were Qwen's own.</strong> Training on them can make good answers more\n  likely, but it doesn't show the model a method it never used.</li>\n<li><strong>It was one short round.</strong> We generated once and trained for 250 small updates.</li>\n</ul>\n<span class=\"paragraph\">What we'd keep from this:</span>\n<ul>\n<li><strong>Always train a control.</strong> <code>top_k_overall</code> scored 0.6 points above the original\n  model. Alone, that could pass for a small win, but <code>random_per_prompt</code> gained 0.8\n  without the judge.</li>\n<li><strong>Check the judge before you train.</strong> It takes only the scored answers and a\n  key, and it shows how much better the training data could get.</li>\n<li><strong>A good judge can't add what isn't there.</strong> 48 questions had no right answer to\n  pick.</li>\n<li><strong>Read the failures.</strong> About half of the judge's mistakes were partly the\n  question's fault, or the answer key's.</li>\n</ul></span>"
+          }
+        }
+      ],
+      "console": []
+    }
+  ]
+}
