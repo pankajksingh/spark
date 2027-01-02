@@ -1,7 +1,8 @@
 # spark
 
-Hands-on tutorials on fine-tuning language models, worked through on an NVIDIA
-DGX Spark.
+Hands-on tutorials on training models, from fine-tuning language models to
+reinforcement learning for a robot. Some were worked through on an NVIDIA DGX
+Spark, and some need only an ordinary CPU.
 
 Each tutorial is a self-contained folder with:
 
@@ -51,6 +52,19 @@ answers. The notebook explores our saved results, so it doesn't need a GPU.
 
 *Topics: rejection sampling, reward models, best-of-N, controls, evaluation.*
 
+### [Three robots that stand perfectly still, and the one you should trust](balance-bot-ppo/)
+
+[![Open in molab](https://marimo.io/molab-shield.svg)](https://molab.marimo.io/github/pankajksingh/spark/blob/main/balance-bot-ppo/balance_bot.py)
+
+Teach a simulated two-wheeled robot to balance, in three phases of about 5 minutes
+each on a CPU. All three policies score almost perfectly, but one falls over as soon
+as its motors get weaker, and only the last is hard to knock over. Based on Shawn
+Hymel's
+[Reinforcement Learning for Robotics](https://github.com/ShawnHymel/make-reinforcement-learning-for-robotics).
+
+*Topics: reinforcement learning, PPO, MuJoCo, domain randomization, robustness testing.*
+
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE), except for files in `third_party/` folders, which keep their own
+licenses.
